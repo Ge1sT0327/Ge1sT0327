@@ -26,6 +26,7 @@ Focused on **Vision-Language Models (LVLMs)**, **Computer Vision & Medical Imagi
 ### LLM Agents & AI Engineering
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**agent-runtime**](https://github.com/Ge1sT0327/agent-runtime) | Agent Infra / Durable Runtime | Zero-dep core durable execution runtime (SQLite WAL checkpoints, idempotent crash recovery, time-travel replay, HITL approval, subprocess sandbox, MCP JSON-RPC 2.0, OTLP/JSON export & FastAPI Trace Inspector) |
 | [**table-understanding-agent**](https://github.com/Ge1sT0327/table-understanding-agent) | Undergraduate Thesis / LLM Agent | LLM-based table understanding agent & evaluation harness (Qwen2.5-7B + vLLM, multi-format table serialization & tool-use benchmarks) |
 | [**S2S**](https://github.com/Ge1sT0327/S2S) | AI Document-to-Slides | Full-stack Django + SVG design engine turning scripts into polished slide decks with LLM layout planning and brand templates |
 | [**llm-course**](https://github.com/Ge1sT0327/llm-course) | LLM App Development Curriculum | 6-module hands-on course covering Prompt Engineering, Function Calling, Advanced RAG, LangGraph Agents, LoRA SFT, and vLLM deployment |
